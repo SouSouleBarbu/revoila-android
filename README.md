@@ -1,6 +1,6 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha24** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha25** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
@@ -8,13 +8,13 @@ Ce dépôt distribue l’application signée et sa notice de test. Vérifiez la 
 
 ## Essayer les nouveaux réglages
 
-1. Dans **Nouveau**, sous **Déclenchement du rappel**, choisissez un moment ou un lieu. **Maintenant** est sélectionné à l’ouverture.
-2. Pour une autre échéance, touchez **Autre**. Choisissez une date et une heure ou entrez un délai en minutes.
-3. Pour un rappel sur place, touchez un favori ou **Autre lieu** pour ouvrir la carte. Choisissez l’arrivée, le départ ou la présence.
-4. Touchez la date personnalisée ou le lieu pour le modifier. La croix retire le choix et la répétition associée. Choisissez ensuite un nouveau déclencheur.
-5. Pour recevoir une alerte à 5 h et une autre à 20 h, ouvrez **Répétition → Chaque jour** et réglez les deux horaires. Chacune a sa propre notification.
+1. Dans **Nouveau**, sous **Déclenchement du rappel**, choisissez un moment, un lieu ou les deux. **Maintenant** est sélectionné à l’ouverture et se désactive dès que vous choisissez un lieu.
+2. Touchez **Autre** pour choisir demain à 18 h, puis sélectionnez un favori ou ouvrez la carte avec **Autre lieu**. Vous pouvez aussi commencer par le lieu.
+3. Choisissez **Arrivée**. Avec **ET**, la première entrée à partir de 18 h déclenche le rappel. Une arrivée avant 18 h ne suffit pas. Avec **OU**, le rappel se déclenche à votre arrivée ou à 18 h, selon ce qui arrive en premier.
+4. Si vous voulez aussi une alerte à 18 h quand vous êtes déjà sur place, choisissez **Présence** et **ET**.
+5. Une croix permet de retirer une seule des conditions. Appuyez sur **Programmer** pour enregistrer le rappel.
 
-Mettez tous les téléphones à jour avant de programmer plusieurs horaires. Pour le moment, créez et modifiez ces séries dans Android.
+Mettez tous les téléphones à jour avant d’utiliser les rappels combinés et les séries à plusieurs horaires. Pour le moment, créez et modifiez ces rappels dans Android.
 
 ## Vous avez reçu une invitation
 
@@ -32,7 +32,7 @@ Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis vot
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
 
-APK 1.0-alpha24 · SHA-256 `eb48574741551e5926fbef009943c914432fea1e06e83751beda09392f8c876d`
+APK 1.0-alpha25 · SHA-256 `1f81a0258db552dbeacd59b5d851038af279474fae59b3313652c6080e0f651b`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
