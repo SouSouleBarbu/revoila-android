@@ -1,16 +1,24 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha17** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha23** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
 Ce dépôt distribue l’application signée et sa notice de test. Vérifiez la provenance du fichier avant de l’installer. Pour une mise à jour, gardez l’application existante et installez la nouvelle version par-dessus.
 
+## Essayer les nouveaux réglages
+
+1. Dans **Nouveau**, choisissez **Répétition → Chaque jour**. Ajoutez 5 h puis 20 h. Vérifiez la prochaine alerte et touchez **Valider**, puis **Programmer**. Chaque heure a sa propre notification.
+2. Pour adapter les jours de chaque heure, choisissez **Chaque semaine**. Pour arrêter la série après un nombre donné d’alertes ou à une date précise, ouvrez **Intervalle et fin**.
+3. Pour un rappel sur place, choisissez **Lieu**, puis un favori ou **Autre**. Indiquez si l’alerte doit se déclencher à l’arrivée, au départ ou en cas de présence. Si vous avez choisi une heure dans **Moment**, vérifiez si les deux conditions doivent être remplies ou si la première suffit.
+
+Mettez tous les téléphones à jour avant de programmer plusieurs horaires. Pour le moment, créez et modifiez ces séries dans Android.
+
 ## Vous avez reçu une invitation
 
 Le message reçu contient le rappel et son échéance. Vous pouvez le lire sans installer l’application.
 
-- Pour une alerte sur ce téléphone sans connexion Gmail, ouvrez le fichier `lieu.revoila` joint au message. Vous pouvez aussi le télécharger puis choisir **Nouveau → Ouvrir une invitation** dans Revoilà.
+- Pour une alerte sur ce téléphone sans connexion Gmail, ouvrez le fichier `lieu.revoila` joint au message. Vous pouvez aussi le télécharger puis choisir **Paramètres → Ouvrir une invitation** dans Revoilà.
 - Vérifiez le message, la date et, le cas échéant, le centre et le rayon du lieu avant d’accepter. Pour un rappel de lieu, autorisez la position précise et l’accès en arrière-plan sur votre téléphone.
 - Avec un compte Gmail de test autorisé, Revoilà recherche également les invitations reçues. La première demande une validation. Si elle manque, vérifiez que le message ne se trouve ni dans la corbeille ni dans les spams. Revoilà ignore ces deux dossiers. Vérifiez l’identité de l’expéditeur avant de choisir l’acceptation automatique. Retirez cet accord dans les paramètres quand vous le souhaitez.
 
@@ -21,6 +29,8 @@ Le téléchargement est public. La connexion Gmail reste réservée aux comptes 
 Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis votre boîte Gmail après confirmation. Le message peut comprendre le texte, les pièces jointes choisies et le centre et le rayon du lieu. Le téléphone du destinataire déclenche le rappel après acceptation. Une invitation ne contient pas la position en temps réel du téléphone.
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
+
+APK 1.0-alpha23 · SHA-256 `580d538dbb3e2fc31562731b97ad9a718096fab8ae3006c053aa9fb9b9c11376`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
