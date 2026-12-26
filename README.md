@@ -1,6 +1,6 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha23** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha24** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
@@ -8,9 +8,11 @@ Ce dépôt distribue l’application signée et sa notice de test. Vérifiez la 
 
 ## Essayer les nouveaux réglages
 
-1. Dans **Nouveau**, choisissez **Répétition → Chaque jour**. Ajoutez 5 h puis 20 h. Vérifiez la prochaine alerte et touchez **Valider**, puis **Programmer**. Chaque heure a sa propre notification.
-2. Pour adapter les jours de chaque heure, choisissez **Chaque semaine**. Pour arrêter la série après un nombre donné d’alertes ou à une date précise, ouvrez **Intervalle et fin**.
-3. Pour un rappel sur place, choisissez **Lieu**, puis un favori ou **Autre**. Indiquez si l’alerte doit se déclencher à l’arrivée, au départ ou en cas de présence. Si vous avez choisi une heure dans **Moment**, vérifiez si les deux conditions doivent être remplies ou si la première suffit.
+1. Dans **Nouveau**, sous **Déclenchement du rappel**, choisissez un moment ou un lieu. **Maintenant** est sélectionné à l’ouverture.
+2. Pour une autre échéance, touchez **Autre**. Choisissez une date et une heure ou entrez un délai en minutes.
+3. Pour un rappel sur place, touchez un favori ou **Autre lieu** pour ouvrir la carte. Choisissez l’arrivée, le départ ou la présence.
+4. Touchez la date personnalisée ou le lieu pour le modifier. La croix retire le choix et la répétition associée. Choisissez ensuite un nouveau déclencheur.
+5. Pour recevoir une alerte à 5 h et une autre à 20 h, ouvrez **Répétition → Chaque jour** et réglez les deux horaires. Chacune a sa propre notification.
 
 Mettez tous les téléphones à jour avant de programmer plusieurs horaires. Pour le moment, créez et modifiez ces séries dans Android.
 
@@ -30,7 +32,7 @@ Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis vot
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
 
-APK 1.0-alpha23 · SHA-256 `580d538dbb3e2fc31562731b97ad9a718096fab8ae3006c053aa9fb9b9c11376`
+APK 1.0-alpha24 · SHA-256 `eb48574741551e5926fbef009943c914432fea1e06e83751beda09392f8c876d`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
