@@ -1,12 +1,24 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha25** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha26** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
 Ce dépôt distribue l’application signée et sa notice de test. Vérifiez la provenance du fichier avant de l’installer. Pour une mise à jour, gardez l’application existante et installez la nouvelle version par-dessus.
 
-## Essayer les nouveaux réglages
+## Reporter un rappel de lieu
+
+Sur chaque téléphone, installez cette version avant de reporter un rappel de lieu. Dans la notification ou dans **Rappels → À traiter**, touchez **Reporter**.
+
+- **Arrivée** attend la prochaine entrée dans la zone.
+- **Présence** attend que le téléphone détecte une sortie, puis un retour. L’alerte reste masquée tant que vous restez sur place.
+- **Départ** attend la prochaine sortie de la zone.
+
+Touchez le bouton au nom du lieu pour confirmer. Ce choix remplace l’heure de cette alerte. Les autres horaires de la série sont conservés. Vous pouvez aussi toucher **Reporter à un autre moment** pour choisir une date ou un délai. Le téléphone doit être autorisé à accéder à la position précise en arrière-plan pour surveiller une zone.
+
+## Créer un rappel
+
+Les boutons **+ Autre** et **+ Autre lieu** ont désormais un contour en tirets. Ils ouvrent les sélecteurs de date et de lieu.
 
 1. Dans **Nouveau**, sous **Déclenchement du rappel**, choisissez un moment, un lieu ou les deux. **Maintenant** est sélectionné à l’ouverture et se désactive dès que vous choisissez un lieu.
 2. Touchez **Autre** pour choisir demain à 18 h, puis sélectionnez un favori ou ouvrez la carte avec **Autre lieu**. Vous pouvez aussi commencer par le lieu.
@@ -32,7 +44,7 @@ Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis vot
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
 
-APK 1.0-alpha25 · SHA-256 `1f81a0258db552dbeacd59b5d851038af279474fae59b3313652c6080e0f651b`
+APK 1.0-alpha26 · SHA-256 `a3ee8a607fee33080d48a2a5009cbc775a682c7529104c63874e30383e1d8e24`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
