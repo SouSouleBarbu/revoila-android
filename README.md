@@ -1,6 +1,6 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha28** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha30** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
@@ -12,7 +12,7 @@ Mettez à jour tous vos téléphones avant de synchroniser les nouveaux calendri
 
 1. Choisissez un moment et ouvrez **Répétition → Chaque jour → Ajouter un horaire**. Vous pouvez garder 5 h et 18 h sur une même fiche et choisir des jours différents pour chaque heure en mode hebdomadaire.
 2. Avec **Chaque mois**, cochez plusieurs jours de 1 à 31. Avec **Chaque année**, ouvrez **Ajouter une date**, choisissez un mois et cochez des jours. Vous pouvez changer de mois avant de valider. Le 31 avril tombe le 30 avril. Le 29 février tombe le 28 les années ordinaires. Deux dates ramenées au même jour donnent une seule alerte par horaire.
-3. Sélectionnez un lieu. Si seul **Maintenant** était sélectionné, la répétition passe sous le lieu. Avec un moment et un lieu, **Combiner les deux ?** laisse place à **ET / OU**. Réglez les deux répétitions séparément.
+3. Pour ajouter un lieu en gardant votre horaire, touchez **+ Combiner** à droite de **Déclenchement du rappel** avant de choisir le lieu. Réglez les deux répétitions séparément.
 4. Pour le lieu, gardez **Une seule fois** ou choisissez **À chaque passage** ou **La première fois**. Vous retrouvez les mêmes jours, dates, intervalles et fins. Ajoutez une heure **À partir de** ou gardez toute la journée.
 
 Avec **À chaque passage**, lundi et mercredi à partir de 18 h, chaque retour ces jours-là compte jusqu’à minuit. Avec **La première fois**, le 5 et le 20 à partir de 18 h, un premier retour le 6 à 9 h compte pour le 5. Le rappel se réarme le 20 à 18 h.
@@ -35,11 +35,11 @@ Touchez le bouton au nom du lieu pour confirmer. Ce choix remplace l’heure de 
 
 Les boutons **+ Autre** et **+ Autre lieu** ont désormais un contour en tirets. Ils ouvrent les sélecteurs de date et de lieu.
 
-1. Dans **Nouveau**, sous **Déclenchement du rappel**, choisissez un moment, un lieu ou les deux. **Maintenant** est sélectionné à l’ouverture et se désactive dès que vous choisissez un lieu.
-2. Touchez **Autre** pour choisir demain à 18 h, puis sélectionnez un favori ou ouvrez la carte avec **Autre lieu**. Vous pouvez aussi commencer par le lieu.
+1. Dans **Nouveau**, le choix est unique par défaut. Sélectionner un lieu remplace le moment et sa répétition. Sélectionner un moment, même **Maintenant**, remplace le lieu et sa répétition.
+2. Sélectionnez un favori ou ouvrez la carte avec **Autre lieu**. Touchez **+ Combiner** à droite du titre. Le bouton disparaît et **ET / OU** apparaît entre le moment et le lieu. Touchez **Autre** pour choisir demain à 18 h. Vous pouvez aussi commencer par l’heure.
 3. Pour un rappel ponctuel, choisissez **Arrivée**. Avec **ET**, la première entrée à partir de 18 h déclenche le rappel. Une arrivée avant 18 h ne suffit pas. Avec **OU**, le rappel se déclenche à votre arrivée ou à 18 h, selon ce qui arrive en premier.
 4. Si vous voulez aussi une alerte à 18 h quand vous êtes déjà sur place, choisissez **Présence** et **ET**.
-5. Une croix permet de retirer une seule des conditions. Appuyez sur **Programmer** pour enregistrer le rappel.
+5. La croix près d’**ET / OU** revient au choix unique et garde la première condition. En modification d’un rappel déjà combiné, elle garde le moment. La croix d’un résumé permet de retirer cette condition uniquement. Appuyez sur **Programmer** pour enregistrer le rappel.
 
 Mettez tous les téléphones à jour avant d’utiliser les rappels combinés et les séries à plusieurs horaires. Pour le moment, créez et modifiez ces rappels dans Android.
 
@@ -59,7 +59,7 @@ Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis vot
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
 
-APK 1.0-alpha28 · SHA-256 `629ed7e5ef6a6c756a2f4be998ea0730fae758c47f63cb7c8799187194e6b651`
+APK 1.0-alpha30 · SHA-256 `2652ee695d78d25e8dc1f488c73ae1e432162ee43330ad656ebe9b935e2fc33a`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
