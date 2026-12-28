@@ -1,6 +1,6 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha30** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha31** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
@@ -9,6 +9,8 @@ Ce dépôt distribue l’application signée et sa notice de test. Vérifiez la 
 ## Répéter un rappel
 
 Mettez à jour tous vos téléphones avant de synchroniser les nouveaux calendriers.
+
+En choix unique, **Répétition** se trouve sous les moments et les lieux. Touchez cette ligne pour régler les horaires du moment choisi ou les passages au lieu sélectionné. Quand vous activez **+ Combiner**, chaque condition a sa propre ligne.
 
 1. Choisissez un moment et ouvrez **Répétition → Chaque jour → Ajouter un horaire**. Vous pouvez garder 5 h et 18 h sur une même fiche et choisir des jours différents pour chaque heure en mode hebdomadaire.
 2. Avec **Chaque mois**, cochez plusieurs jours de 1 à 31. Avec **Chaque année**, ouvrez **Ajouter une date**, choisissez un mois et cochez des jours. Vous pouvez changer de mois avant de valider. Le 31 avril tombe le 30 avril. Le 29 février tombe le 28 les années ordinaires. Deux dates ramenées au même jour donnent une seule alerte par horaire.
@@ -33,7 +35,7 @@ Touchez le bouton au nom du lieu pour confirmer. Ce choix remplace l’heure de 
 
 ## Créer un rappel
 
-Les boutons **+ Autre** et **+ Autre lieu** ont désormais un contour en tirets. Ils ouvrent les sélecteurs de date et de lieu.
+Les lieux favoris reprennent la présentation des moments, avec leur icône au-dessus du nom. Faites défiler les favoris horizontalement. Les boutons **+ Autre** et **+ Autre lieu** ont un contour en tirets et ouvrent les sélecteurs de date et de lieu.
 
 1. Dans **Nouveau**, le choix est unique par défaut. Sélectionner un lieu remplace le moment et sa répétition. Sélectionner un moment, même **Maintenant**, remplace le lieu et sa répétition.
 2. Sélectionnez un favori ou ouvrez la carte avec **Autre lieu**. Touchez **+ Combiner** à droite du titre. Le bouton disparaît et **ET / OU** apparaît entre le moment et le lieu. Touchez **Autre** pour choisir demain à 18 h. Vous pouvez aussi commencer par l’heure.
@@ -59,7 +61,7 @@ Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis vot
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
 
-APK 1.0-alpha30 · SHA-256 `2652ee695d78d25e8dc1f488c73ae1e432162ee43330ad656ebe9b935e2fc33a`
+APK 1.0-alpha31 · SHA-256 `268929b24d04dbfad9b4398e9c7d4e0cbbbb575aa820f995aae80f75b48230ad`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
