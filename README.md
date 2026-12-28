@@ -1,6 +1,6 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha27** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha28** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
@@ -8,9 +8,14 @@ Ce dépôt distribue l’application signée et sa notice de test. Vérifiez la 
 
 ## Répéter un rappel
 
-1. Choisissez un moment et ouvrez **Répétition → Chaque jour → Ajouter un horaire**. Vous pouvez garder 5 h et 18 h sur une même fiche.
-2. Choisissez un lieu. Si seul **Maintenant** était sélectionné, la répétition passe sous le lieu. Avec une heure et un lieu, réglez **Répétition du moment** et **Répétition du lieu** séparément.
-3. Pour le lieu, choisissez tous les passages, seulement les jours cochés, le premier passage quotidien ou une période plus longue. Une semaine libre va du lundi au dimanche. Les règles mensuelles et annuelles attendent le premier passage à partir de la date choisie.
+Mettez à jour tous vos téléphones avant de synchroniser les nouveaux calendriers.
+
+1. Choisissez un moment et ouvrez **Répétition → Chaque jour → Ajouter un horaire**. Vous pouvez garder 5 h et 18 h sur une même fiche et choisir des jours différents pour chaque heure en mode hebdomadaire.
+2. Avec **Chaque mois**, cochez plusieurs jours de 1 à 31. Avec **Chaque année**, ouvrez **Ajouter une date**, choisissez un mois et cochez des jours. Vous pouvez changer de mois avant de valider. Le 31 avril tombe le 30 avril. Le 29 février tombe le 28 les années ordinaires. Deux dates ramenées au même jour donnent une seule alerte par horaire.
+3. Sélectionnez un lieu. Si seul **Maintenant** était sélectionné, la répétition passe sous le lieu. Avec un moment et un lieu, **Combiner les deux ?** laisse place à **ET / OU**. Réglez les deux répétitions séparément.
+4. Pour le lieu, gardez **Une seule fois** ou choisissez **À chaque passage** ou **La première fois**. Vous retrouvez les mêmes jours, dates, intervalles et fins. Ajoutez une heure **À partir de** ou gardez toute la journée.
+
+Avec **À chaque passage**, lundi et mercredi à partir de 18 h, chaque retour ces jours-là compte jusqu’à minuit. Avec **La première fois**, le 5 et le 20 à partir de 18 h, un premier retour le 6 à 9 h compte pour le 5. Le rappel se réarme le 20 à 18 h.
 
 Avec **ET** et 18 h chaque jour, la première arrivée peut avoir lieu le lendemain matin. Pour être averti à chaque retour entre 18 h et 20 h, choisissez **À chaque passage → Date et heure** et fixez la fin à 20 h. Un retour à 20 h est hors créneau. Vous pouvez aussi fixer un nombre de passages par créneau. Avec plusieurs horaires, la même durée s’applique à chaque ouverture et la fin ne peut pas dépasser l’ouverture suivante.
 
@@ -54,7 +59,7 @@ Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis vot
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
 
-APK 1.0-alpha27 · SHA-256 `344666c749e95cade1f57159cf5eff81797d7b6a0a78bd4f265fce6feed46c06`
+APK 1.0-alpha28 · SHA-256 `629ed7e5ef6a6c756a2f4be998ea0730fae758c47f63cb7c8799187194e6b651`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
