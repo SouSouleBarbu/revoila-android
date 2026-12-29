@@ -1,6 +1,6 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha32** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha33** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
@@ -31,15 +31,23 @@ Dans **Paramètres → Raccourcis → Personnaliser**, réglez les fins des favo
 
 Avec **OU**, les deux répétitions peuvent chacune déclencher une alerte. Terminer l’une laisse les autres disponibles. Les alertes géographiques dépendent de la détection locale par Android.
 
-## Reporter un rappel de lieu
+## Ouvrir un rappel et le reporter
 
-Sur chaque téléphone, installez cette version avant de reporter un rappel de lieu. Dans la notification ou dans **Rappels → À traiter**, touchez **Reporter**.
+Mettez chaque téléphone à jour. Touchez une notification personnelle pour corriger le texte, la date ou le lieu. Pour un mail, la notification ouvre Gmail et **Reporter** permet de modifier le rappel dans Revoilà.
+
+Pour un rappel personnel avec lieu, **Reporter** remet directement l’alerte en attente. Un message bref confirme le prochain passage. Le bouton est absent pour **À chaque passage**, qui se réarme automatiquement, et pour les notes sans lieu.
 
 - **Arrivée** attend la prochaine entrée dans la zone.
 - **Présence** attend que le téléphone détecte une sortie, puis un retour. L’alerte reste masquée tant que vous restez sur place.
 - **Départ** attend la prochaine sortie de la zone.
 
-Touchez le bouton au nom du lieu pour confirmer. Ce choix remplace l’heure de cette alerte. Les autres horaires de la série sont conservés. Vous pouvez aussi toucher **Reporter à un autre moment** pour choisir une date ou un délai. Le téléphone doit être autorisé à accéder à la position précise en arrière-plan pour surveiller une zone.
+Ce choix remplace l’heure de cette alerte. Les autres horaires de la série sont conservés. Le téléphone doit être autorisé à accéder à la position précise en arrière-plan pour surveiller une zone.
+
+## Essayer les autres nouveautés
+
+- Partagez une capture d’écran vers Revoilà. Touchez sa miniature pour l’agrandir. Dépliez l’alerte pour vérifier l’aperçu sur ce téléphone. La synchronisation ne télécharge pas les images sur les autres appareils.
+- Sous **Autre**, essayez un délai en minutes, en heures, en jours ou en mois.
+- Dans **Paramètres → Navigation**, choisissez l’onglet à afficher au démarrage, après création et après modification. Les trois réglages proposent **Nouveau** par défaut.
 
 ## Créer un rappel
 
@@ -69,7 +77,7 @@ Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis vot
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
 
-APK 1.0-alpha32 · SHA-256 `758b4988e6804e75f80c16c25ce2e948f1afbe2cb7475364069fcdfdec27b415`
+APK 1.0-alpha33 · SHA-256 `16cfa361bfdad997d81c08d0032d38065d28e16e26fa3530b0eeae71dd5b1166`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
