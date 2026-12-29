@@ -1,6 +1,6 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha35** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha36** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
@@ -45,7 +45,7 @@ Ce choix remplace l’heure de cette alerte. Les autres horaires de la série so
 
 ## Essayer les autres nouveautés
 
-- Installez l’alpha35 sur les téléphones du même compte Gmail. Partagez des fichiers vers Revoilà ou utilisez le trombone dans la fiche. Le lot peut réunir jusqu’à 12 fichiers et 8 Mo, y compris les PDF, documents, archives, photos, sons et vidéos. Après synchronisation, touchez un nom sur le second appareil pour ouvrir le fichier avec une application compatible. Pour une capture d’écran, ouvrez le rappel sur l’autre téléphone. Touchez sa miniature pour l’agrandir. Dépliez l’alerte pour voir l’aperçu. Une image reçue après l’alerte peut s’afficher en silence. Pour un ancien rappel encore ouvert, synchronisez d’abord le téléphone qui possède les originaux.
+- Installez l’alpha36 sur les téléphones du même compte Gmail. Partagez des fichiers vers Revoilà ou utilisez le trombone dans la fiche. Le lot peut réunir jusqu’à 12 fichiers et 8 Mo, y compris les PDF, documents, archives, photos, sons et vidéos. Après synchronisation, touchez un nom sur le second appareil pour ouvrir le fichier en lecture seule avec une application compatible. Le lecteur reçoit le nom du document. Pour une capture d’écran, ouvrez le rappel sur l’autre téléphone. Touchez sa miniature pour l’agrandir. Dépliez l’alerte pour voir l’aperçu. Une image reçue après l’alerte peut s’afficher en silence. Pour un ancien rappel encore ouvert, synchronisez d’abord le téléphone qui possède les originaux.
 - Ouvrez **Paramètres → Mode de notification par défaut** et choisissez **Normal**, **Épinglé** ou **Silencieux**. Ce choix se synchronise et s’applique aux nouveaux rappels. En mode silencieux, l’image est visible dans la liste des rappels et aucune notification Revoilà n’est envoyée.
 - Sous **Autre**, essayez un délai en minutes, en heures, en jours ou en mois.
 - Dans **Paramètres → Navigation**, choisissez l’onglet à afficher au démarrage, après création et après modification. Les trois réglages proposent **Nouveau** par défaut.
@@ -78,7 +78,7 @@ Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis vot
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
 
-APK 1.0-alpha35 · SHA-256 `d2e736ffa5b82292fb7aeedc66db52b5ca8d81ace457d65a60d8be1d00630d02`
+APK 1.0-alpha36 · SHA-256 `d2185420655208dc12c8c444a7947f38c880a8638034ca2f7cf24f040fef1fc9`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
