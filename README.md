@@ -1,6 +1,6 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha33** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha34** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
@@ -45,7 +45,8 @@ Ce choix remplace l’heure de cette alerte. Les autres horaires de la série so
 
 ## Essayer les autres nouveautés
 
-- Partagez une capture d’écran vers Revoilà. Touchez sa miniature pour l’agrandir. Dépliez l’alerte pour vérifier l’aperçu sur ce téléphone. La synchronisation ne télécharge pas les images sur les autres appareils.
+- Installez l’alpha34 sur les téléphones du même compte Gmail. Partagez une capture d’écran vers Revoilà puis ouvrez le rappel sur l’autre téléphone. Touchez sa miniature pour l’agrandir. Dépliez l’alerte pour voir l’aperçu. Une image reçue après l’alerte peut s’afficher en silence. Pour un ancien rappel encore ouvert, synchronisez d’abord le téléphone qui possède l’image.
+- Ouvrez **Paramètres → Mode de notification par défaut** et choisissez **Normal**, **Épinglé** ou **Silencieux**. Ce choix se synchronise et s’applique aux nouveaux rappels. En mode silencieux, l’image est visible dans la liste des rappels et aucune notification Revoilà n’est envoyée.
 - Sous **Autre**, essayez un délai en minutes, en heures, en jours ou en mois.
 - Dans **Paramètres → Navigation**, choisissez l’onglet à afficher au démarrage, après création et après modification. Les trois réglages proposent **Nouveau** par défaut.
 
@@ -77,7 +78,7 @@ Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis vot
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
 
-APK 1.0-alpha33 · SHA-256 `16cfa361bfdad997d81c08d0032d38065d28e16e26fa3530b0eeae71dd5b1166`
+APK 1.0-alpha34 · SHA-256 `c54143b63901772e7d9caacb2858265f7b3bfa283e85ffaec39e5043e017896b`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
