@@ -1,6 +1,6 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha31** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha32** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
@@ -14,12 +14,20 @@ En choix unique, **Répétition** se trouve sous les moments et les lieux. Touch
 
 1. Choisissez un moment et ouvrez **Répétition → Chaque jour → Ajouter un horaire**. Vous pouvez garder 5 h et 18 h sur une même fiche et choisir des jours différents pour chaque heure en mode hebdomadaire.
 2. Avec **Chaque mois**, cochez plusieurs jours de 1 à 31. Avec **Chaque année**, ouvrez **Ajouter une date**, choisissez un mois et cochez des jours. Vous pouvez changer de mois avant de valider. Le 31 avril tombe le 30 avril. Le 29 février tombe le 28 les années ordinaires. Deux dates ramenées au même jour donnent une seule alerte par horaire.
-3. Pour ajouter un lieu en gardant votre horaire, touchez **+ Combiner** à droite de **Déclenchement du rappel** avant de choisir le lieu. Réglez les deux répétitions séparément.
-4. Pour le lieu, gardez **Une seule fois** ou choisissez **À chaque passage** ou **La première fois**. Vous retrouvez les mêmes jours, dates, intervalles et fins. Ajoutez une heure **À partir de** ou gardez toute la journée.
+3. Pour ajouter un lieu en gardant votre horaire, touchez **+ Combiner** à droite de **Déclenchement du rappel** avant de choisir le lieu. L’explication suit la croix à droite du sélecteur ET / OU.
+4. Pour un lieu seul ou combiné avec **OU**, gardez **Une seule fois** ou choisissez **À chaque passage** ou **La première fois**. Vous retrouvez les mêmes jours, dates, intervalles et fins. Ajoutez une heure **À partir de** ou gardez toute la journée.
 
 Avec **À chaque passage**, lundi et mercredi à partir de 18 h, chaque retour ces jours-là compte jusqu’à minuit. Avec **La première fois**, le 5 et le 20 à partir de 18 h, un premier retour le 6 à 9 h compte pour le 5. Le rappel se réarme le 20 à 18 h.
 
-Avec **ET** et 18 h chaque jour, la première arrivée peut avoir lieu le lendemain matin. Pour être averti à chaque retour entre 18 h et 20 h, choisissez **À chaque passage → Date et heure** et fixez la fin à 20 h. Un retour à 20 h est hors créneau. Vous pouvez aussi fixer un nombre de passages par créneau. Avec plusieurs horaires, la même durée s’applique à chaque ouverture et la fin ne peut pas dépasser l’ouverture suivante.
+Avec **ET**, ouvrez **Répétition du moment**. Chaque horaire a sa propre **Fin du créneau**. Si vous ajoutez 18 h à un créneau quotidien de 5 h à minuit, vous obtenez 5 h–18 h et 18 h–minuit. Une arrivée à 18 h appartient uniquement au deuxième créneau.
+
+Dans **Répétition du lieu**, choisissez la fréquence des alertes.
+
+- **Une seule fois** arrête la série au premier passage valable.
+- **À chaque passage** alerte à chaque passage dans le créneau.
+- **La première fois** alerte au premier passage de chaque créneau. C’est le choix proposé quand vous ajoutez une répétition du moment, sauf si vous avez déjà choisi une autre option.
+
+Dans **Paramètres → Raccourcis → Personnaliser**, réglez les fins des favoris ET. Par défaut, **Ce soir** commence à 18 h, **Demain matin** et **Lundi prochain** à 5 h. Ils finissent à minuit. **Ce week-end** couvre le vendredi à partir de 18 h, le samedi et tout le dimanche.
 
 Avec **OU**, les deux répétitions peuvent chacune déclencher une alerte. Terminer l’une laisse les autres disponibles. Les alertes géographiques dépendent de la détection locale par Android.
 
@@ -35,7 +43,7 @@ Touchez le bouton au nom du lieu pour confirmer. Ce choix remplace l’heure de 
 
 ## Créer un rappel
 
-Les lieux favoris reprennent la présentation des moments, avec leur icône au-dessus du nom. Faites défiler les favoris horizontalement. Les boutons **+ Autre** et **+ Autre lieu** ont un contour en tirets et ouvrent les sélecteurs de date et de lieu.
+Les lieux favoris reprennent la présentation des moments, avec leur icône au-dessus du nom. La grille s’étend sur plusieurs lignes. Les boutons **+ Autre** et **+ Autre lieu** ont un contour en tirets et ouvrent les sélecteurs de date et de lieu.
 
 1. Dans **Nouveau**, le choix est unique par défaut. Sélectionner un lieu remplace le moment et sa répétition. Sélectionner un moment, même **Maintenant**, remplace le lieu et sa répétition.
 2. Sélectionnez un favori ou ouvrez la carte avec **Autre lieu**. Touchez **+ Combiner** à droite du titre. Le bouton disparaît et **ET / OU** apparaît entre le moment et le lieu. Touchez **Autre** pour choisir demain à 18 h. Vous pouvez aussi commencer par l’heure.
@@ -61,7 +69,7 @@ Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis vot
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
 
-APK 1.0-alpha31 · SHA-256 `268929b24d04dbfad9b4398e9c7d4e0cbbbb575aa820f995aae80f75b48230ad`
+APK 1.0-alpha32 · SHA-256 `758b4988e6804e75f80c16c25ce2e948f1afbe2cb7475364069fcdfdec27b415`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
