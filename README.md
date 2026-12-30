@@ -1,6 +1,6 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha40** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha41** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
@@ -21,9 +21,11 @@ En choix unique, **Répétition** se trouve sous les moments et les lieux. Touch
 1. Choisissez un moment et ouvrez **Répétition → Chaque jour → Ajouter un horaire**. Vous pouvez garder 5 h et 18 h sur une même fiche et choisir des jours différents pour chaque heure en mode hebdomadaire.
 2. Avec **Chaque mois**, cochez plusieurs jours de 1 à 31. Avec **Chaque année**, ouvrez **Ajouter une date**, choisissez un mois et cochez des jours. Vous pouvez changer de mois avant de valider. Le 31 avril tombe le 30 avril. Le 29 février tombe le 28 les années ordinaires. Deux dates ramenées au même jour donnent une seule alerte par horaire.
 3. Pour ajouter un lieu en gardant votre horaire, touchez **+ Combiner** à droite de **Déclenchement du rappel** avant de choisir le lieu. L’explication suit la croix à droite du sélecteur ET / OU.
-4. Pour un lieu seul ou combiné avec **OU**, gardez **Une seule fois** ou choisissez **À chaque passage** ou **La première fois**. Vous retrouvez les mêmes jours, dates, intervalles et fins. Ajoutez une heure **À partir de** ou gardez toute la journée.
+4. Pour un lieu seul ou combiné avec **OU**, choisissez **Une seule fois** ou **À chaque passage**. Vous pouvez définir une expiration à la date et à l’heure de votre choix. Pour un lieu seul, **Ajouter des jours ou des horaires** ouvre le choix du moment en **ET**.
 
-Avec **À chaque passage**, lundi et mercredi à partir de 18 h, chaque retour ces jours-là compte jusqu’à minuit. Avec **La première fois**, le 5 et le 20 à partir de 18 h, un premier retour le 6 à 9 h compte pour le 5. Le rappel se réarme le 20 à 18 h.
+Avec **À chaque passage**, cochez **Limiter la fréquence**. L’explication sous les champs change avec la valeur et l’unité. **7 jours** après une alerte le mercredi à 18 h, la prochaine arrivée admissible sera le mercredi suivant à partir de 18 h. Avec **1 semaine**, ce sera dès lundi à minuit. Il faut un nouveau passage pour déclencher l’alerte.
+
+Vous pouvez arrêter une répétition après un nombre de déclenchements ou à une date et une heure précises. Les appareils synchronisent la règle par Gmail. Chaque téléphone compte les passages qui l’ont fait sonner. Mettez tous les téléphones à jour avant d’utiliser ces règles.
 
 Avec **ET**, ouvrez **Répétition du moment**. Chaque horaire a sa propre **Fin du créneau**. Si vous ajoutez 18 h à un créneau quotidien de 5 h à minuit, vous obtenez 5 h–18 h et 18 h–minuit. Une arrivée à 18 h appartient uniquement au deuxième créneau.
 
@@ -31,7 +33,7 @@ Dans **Répétition du lieu**, choisissez la fréquence des alertes.
 
 - **Une seule fois** arrête la série au premier passage valable.
 - **À chaque passage** alerte à chaque passage dans le créneau.
-- **La première fois** alerte au premier passage de chaque créneau. C’est le choix proposé quand vous ajoutez une répétition du moment, sauf si vous avez déjà choisi une autre option.
+- **Une fois par créneau** alerte au premier passage de chaque créneau. Ce choix apparaît quand plusieurs créneaux sont possibles et se présélectionne sauf choix explicite. Avec **À chaque passage**, chaque nouveau créneau lève la limite de fréquence précédente. Le nombre de déclenchements reste compté sur toute la série.
 
 Dans **Paramètres → Raccourcis → Personnaliser**, réglez les fins des favoris ET. Par défaut, **Ce soir** commence à 18 h, **Demain matin** et **Lundi prochain** à 5 h. Ils finissent à minuit. **Ce week-end** couvre le vendredi à partir de 18 h, le samedi et tout le dimanche.
 
@@ -51,7 +53,7 @@ Ce choix remplace l’heure de cette alerte. Les autres horaires de la série so
 
 ## Essayer les autres nouveautés
 
-- Installez l’alpha40 sur les téléphones du même compte Gmail. Partagez des fichiers vers Revoilà ou utilisez le trombone dans la fiche. Le lot peut réunir jusqu’à 12 fichiers et 8 Mo, y compris les PDF, documents, archives, photos, sons et vidéos. Après synchronisation, touchez un nom sur le second appareil pour ouvrir le fichier en lecture seule avec une application compatible. Le lecteur reçoit le nom du document. Pour une capture d’écran, ouvrez le rappel sur l’autre téléphone. Touchez sa miniature pour l’agrandir. Dépliez l’alerte pour voir l’aperçu. Une image reçue après l’alerte peut s’afficher en silence. Pour un ancien rappel encore ouvert, synchronisez d’abord le téléphone qui possède les originaux.
+- Installez l’alpha41 sur les téléphones du même compte Gmail. Partagez des fichiers vers Revoilà ou utilisez le trombone dans la fiche. Le lot peut réunir jusqu’à 12 fichiers et 8 Mo, y compris les PDF, documents, archives, photos, sons et vidéos. Après synchronisation, touchez un nom sur le second appareil pour ouvrir le fichier en lecture seule avec une application compatible. Le lecteur reçoit le nom du document. Pour une capture d’écran, ouvrez le rappel sur l’autre téléphone. Touchez sa miniature pour l’agrandir. Dépliez l’alerte pour voir l’aperçu. Une image reçue après l’alerte peut s’afficher en silence. Pour un ancien rappel encore ouvert, synchronisez d’abord le téléphone qui possède les originaux.
 - Ouvrez **Paramètres → Mode de notification par défaut** et choisissez **Normal**, **Épinglé** ou **Silencieux**. Ce choix se synchronise et s’applique aux nouveaux rappels. En mode silencieux, l’image est visible dans la liste des rappels et aucune notification Revoilà n’est envoyée.
 - Sous **Autre → Délai personnalisé**, choisissez **Minutes**, **Heures**, **Jours** ou **Mois** sur une seule ligne. Si le texte agrandi dépasse l’écran, faites glisser la rangée.
 - Dans **Paramètres → Navigation → Après la création d’un rappel**, choisissez **Masquer Revoilà** pour revenir à l’application précédente ou à l’accueil (par défaut), **Afficher les rappels** pour ouvrir la liste ou **Créer un autre rappel** pour enchaîner les saisies. Un message bref confirme chaque création ou modification. Dans **Après la modification d’un rappel**, choisissez **Retour à l’écran précédent** (par défaut) pour retrouver la liste avec vos filtres ou, depuis une notification, revenir à l’application précédente ou à l’accueil. Les autres choix sont **Nouveau rappel** et **Liste des rappels**.
@@ -84,7 +86,7 @@ Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis vot
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
 
-APK 1.0-alpha40 · SHA-256 `03c5dda6013c9d463859ac17acb4952893b0a80599b0b8d72462cebfc06f3807`
+APK 1.0-alpha41 · SHA-256 `979b3be887dcb745111f563a7b05198a5883f05ed811bf8fac51ba9bc1d74981`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
