@@ -1,6 +1,6 @@
 # Revoilà pour Android
 
-**Version de test 1.0-alpha52** · Android 8 ou plus récent · 30 langues
+**Version de test 1.0-alpha53** · Android 8 ou plus récent · 30 langues
 
 [Télécharger Revoilà pour Android](https://github.com/SouSouleBarbu/revoila-android/releases/latest/download/Revoila.apk)
 
@@ -10,7 +10,7 @@ Ce dépôt distribue l’application signée et sa notice de test. Vérifiez la 
 
 Mettez à jour chaque téléphone. Quand vous touchez **Terminer**, Revoilà donne la priorité à cette action dès que le réseau est disponible. L’application vérifie que le message du rappel a quitté la boîte de réception et que son étoile a été retirée si elle était gérée par Revoilà. Les autres occurrences restent actives. Les autres téléphones reçoivent la clôture à leur prochaine synchronisation.
 
-Pour un rappel créé depuis un mail, touchez la notification pour ouvrir **Gmail Web** dans le navigateur de votre téléphone. Le lien désigne le compte, la conversation et le mail d’origine. Si Google vous demande de vous identifier, utilisez le compte connecté à Revoilà. S’il y a eu des réponses, Gmail peut replier le message d’origine. Touchez sa ligne pour le déplier.
+Pour un rappel créé depuis un mail, touchez la notification pour ouvrir **Gmail Web** dans le navigateur de votre téléphone. Le lien indique le compte connecté à Revoilà, y compris lors de la redirection vers Gmail mobile. Il désigne la conversation et le mail d’origine. Si Google vous demande de vous identifier, utilisez le compte connecté à Revoilà. S’il y a eu des réponses, Gmail peut replier le message d’origine. Touchez sa ligne pour le déplier.
 
 ## Réorganiser les lieux favoris
 
@@ -30,7 +30,7 @@ La notification affiche uniquement les éléments restants, séparés par des vi
 
 Par défaut, la dernière coche termine le rappel et chaque nouvelle occurrence repart avec toutes les cases vides. Vous pouvez changer ces deux options dans **⋮** en haut de la liste. Enregistrez les modifications des options, du texte ou de l’ordre des éléments.
 
-Installez l’alpha52 sur tous vos téléphones avant d’utiliser les listes. Elles sont réservées aux rappels personnels dans l’application Android.
+Installez l’alpha53 sur tous vos téléphones avant d’utiliser les listes. Elles sont réservées aux rappels personnels dans l’application Android.
 
 ## Choisir une heure et terminer un rappel
 
@@ -83,7 +83,7 @@ Ce choix remplace l’heure de cette alerte. Les autres horaires de la série so
 
 ## Essayer les autres nouveautés
 
-- Installez l’alpha52 sur les téléphones du même compte Gmail. Partagez des fichiers vers Revoilà ou utilisez le trombone dans la fiche. Le lot peut réunir jusqu’à 12 fichiers et 8 Mo, y compris les PDF, documents, archives, photos, sons et vidéos. Après synchronisation, touchez un nom sur le second appareil pour ouvrir le fichier en lecture seule avec une application compatible. Le lecteur reçoit le nom du document. Pour une capture d’écran, ouvrez le rappel sur l’autre téléphone. Touchez sa miniature pour l’agrandir. Dépliez l’alerte pour voir l’aperçu. Une image reçue après l’alerte peut s’afficher en silence. Pour un ancien rappel encore ouvert, synchronisez d’abord le téléphone qui possède les originaux.
+- Installez l’alpha53 sur les téléphones du même compte Gmail. Partagez des fichiers vers Revoilà ou utilisez le trombone dans la fiche. Le lot peut réunir jusqu’à 12 fichiers et 8 Mo, y compris les PDF, documents, archives, photos, sons et vidéos. Après synchronisation, touchez un nom sur le second appareil pour ouvrir le fichier en lecture seule avec une application compatible. Le lecteur reçoit le nom du document. Pour une capture d’écran, ouvrez le rappel sur l’autre téléphone. Touchez sa miniature pour l’agrandir. Dépliez l’alerte pour voir l’aperçu. Une image reçue après l’alerte peut s’afficher en silence. Pour un ancien rappel encore ouvert, synchronisez d’abord le téléphone qui possède les originaux.
 - Ouvrez **Paramètres → Mode de notification par défaut** et choisissez **Normal**, **Épinglé** ou **Silencieux**. Ce choix se synchronise et s’applique aux nouveaux rappels. En mode silencieux, l’image est visible dans la liste des rappels et aucune notification Revoilà n’est envoyée.
 - Sous **Autre → Délai personnalisé**, choisissez **Minutes**, **Heures**, **Jours** ou **Mois** sur une seule ligne. Si le texte agrandi dépasse l’écran, faites glisser la rangée.
 - Dans **Paramètres → Navigation → Après la création d’un rappel**, choisissez **Masquer Revoilà** pour revenir à l’application précédente ou à l’accueil (par défaut), **Afficher les rappels** pour ouvrir la liste ou **Créer un autre rappel** pour enchaîner les saisies. Un message bref confirme chaque création ou modification. Dans **Après la modification d’un rappel**, choisissez **Retour à l’écran précédent** (par défaut) pour retrouver la liste avec vos filtres ou, depuis une notification, revenir à l’application précédente ou à l’accueil. Les autres choix sont **Nouveau rappel** et **Liste des rappels**.
@@ -116,7 +116,7 @@ Le choix explicite d’un contact envoie **immédiatement** un e-mail depuis vot
 
 Les téléphones et modules utilisant le même compte Gmail se synchronisent automatiquement. Gmail conserve les favoris (nom, icône, centre et rayon), les réglages partagés et une clé dans un message technique. **Toute application capable de lire ce message peut aussi lire la clé.** Ne transférez pas ces messages. Le mode local vous permet d’essayer l’application sans partager ces données.
 
-APK 1.0-alpha52 · SHA-256 `98d799742c0c7d5942a9fb5c4e06458c5a92a6f4c1a7bfccb479ba2fda5ad678`
+APK 1.0-alpha53 · SHA-256 `fc17a6b4c8fd448ecd26a5d9191a308634fea6b8fd515e19d16ab192b3b743d0`
 
 Nom de package `com.sousoulebarbu.revoila` · Certificat de signature SHA-256 `f1bed7044208319e29d2d2e306b100dc45c4681723a6175bb409fd36ad0d714b`
 
